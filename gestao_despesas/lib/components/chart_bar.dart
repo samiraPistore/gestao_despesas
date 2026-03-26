@@ -17,11 +17,11 @@ class ChartBar extends StatelessWidget {
     return Column(
       children: [
         //diminui valor escrito acima das linhas do gáfico para que caiba na tela
-        Container(
+        SizedBox(
           height: 20,
           child: FittedBox(
             child: 
-              Text('${value!.toStringAsFixed(2)}'),
+              Text(value!.toStringAsFixed(2)),
             ),
         ),
         const SizedBox(height: 5),
